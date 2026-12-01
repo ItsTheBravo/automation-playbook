@@ -1,9 +1,9 @@
 # How I run automation
 
 I lead BI and automation in the data team of a field-sales agency that serves FMCG clients: a team of three, alongside a
-Data & Insights Lead, reporting to the Retail Director. The examples come from three builds: weekly client scorecards
-made by a pipeline, a KPI hub, and a field-rep assistant built for 21 reps across two client teams. Every figure is
-measured or on record; anything unmeasured is marked.
+Data & Insights Lead, reporting to the Retail Director. The examples come from four builds: weekly client scorecards made
+by a pipeline, a weekly sales trend report, a KPI hub, and a field-rep assistant built for 21 reps across two client
+teams. Every figure is measured or on record; anything unmeasured is marked.
 
 ## Intake
 
@@ -24,6 +24,7 @@ Net, not gross: the review time that remains counts; unattended machine time and
 | Automation | Before | After | Basis |
 |---|---|---|---|
 | Weekly scorecards (two decks, 84 charts) | About 16 hours a week | About 1 minute of review | Timed. About 48 hours saved over the first three fully unattended weeks |
+| Weekly sales trend report | About 1.5 days a week (11 to 12 hours) | About 10 minutes | Measured: an analyst's end-to-end time before it was automated |
 | A field rep's store brief | 7.2 minutes a store | 0.8 minutes | Timed with 5 reps |
 | Assistant accuracy | | 91 of 100 real questions right | Evaluation set, rerun on every change. Misses: 3 typed follow-ups not understood, 6 scraps of chatter answered instead of ignored. None opened another rep's store |
 | Added licence cost | | None | Below |

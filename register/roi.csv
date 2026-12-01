@@ -1,5 +1,5 @@
 Automation,Unit,Before (hands-on),After (hands-on),Saved per unit (minutes),Units to date,Hours saved to date,Basis,Build hours,Added licence cost,Notes
 Weekly scorecard build,Week,About 16 hours,About 1 minute,959,3,48,Before timed each week; three fully unattended weeks counted; machine time and development time not counted,,,6 weekly cycles built by the pipeline to the end of November 2026; only the 3 fully unattended ones counted
-Weekly scorecard app export,Weekly report,About 1.5 days,About 10 minutes,,,,Stated by the owner; timing method to confirm,,,Minutes saved left blank until the length of a day and the timing method are confirmed
+Weekly sales trend report,Weekly report,About 1.5 days (11 to 12 hours),About 10 minutes,665,,,Before: an analyst's measured end-to-end time (owner); 665 minutes uses a 7.5-hour day (710 with an 8-hour day),,,Units to date not recorded: fill with the number of weekly reports made since it was automated
 Field-rep assistant,Store brief,7.2 minutes,0.8 minutes,6.4,,,"Timed with 5 reps; a small benchmark, not a population average",,"None, by design",Briefs to date left blank: fill from the weekly usage summary
 KPI hub,Month,About 20 hours,,,,,Stated by the owner; time now not recorded,,,Fill After once a normal monthly run is timed

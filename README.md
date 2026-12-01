@@ -8,7 +8,7 @@ register, filled in with real figures only. Everything is generic: no client, re
 | File | Use it to |
 |---|---|
 | [docs/how-i-run-automation.md](docs/how-i-run-automation.md) | Read how I use these templates: intake, return on investment, roadmap, enablement and mentoring, on one page |
-| [register/automation_register.csv](register/automation_register.csv) | See every automation I run: what it does, owner, trigger, systems, hours saved and the basis for that figure (19 automations, described generically) |
+| [register/automation_register.csv](register/automation_register.csv) | See every automation I run: what it does, owner, trigger, systems, hours saved and the basis for that figure (20 automations, described generically) |
 | [register/roi.csv](register/roi.csv) | Return on investment with real figures only: before and after per unit, units to date, the basis; blank where nobody has measured |
 | [templates/intake_scoring.md](templates/intake_scoring.md) | Score a request on value, effort and risk, and turn the scores into Now, Next or Park |
 | [templates/decision_record.md](templates/decision_record.md) | Record why a tool or design was chosen; two real records in [decisions/](decisions/) |
@@ -28,16 +28,17 @@ register, filled in with real figures only. Everything is generic: no client, re
 
 ## What the register shows today
 
-19 automations. Four have figures on record:
+20 automations. Four have figures on record:
 
 | Automation | Figure | Basis |
 |---|---|---|
 | Weekly scorecard build | About 16 hours a week by hand; about 1 minute of review now. About 48 hours saved over the first 3 fully unattended weeks | Before: timed each week; machine time and build time not counted |
-| Weekly scorecard app export | About 1.5 days per weekly report before; about 10 minutes now | Stated by the owner; timing method to confirm |
+| Weekly sales trend report | About 1.5 days (11 to 12 hours) a week before; about 10 minutes now | Before: an analyst's measured end-to-end time, as stated by the owner |
 | Field-rep assistant | 7.2 minutes per store brief before; 0.8 minutes now | Timed with 5 reps (a small benchmark) |
 | KPI hub | Replaces about 20 hours a month of manual scoring | Stated by the owner; the time it takes now is not yet recorded |
 
-The other 15 say "Not measured".
+Of the other 16, 14 say "Not measured", one is a quality check (the evaluation set), and one, the scorecard app's
+export, is part of the scorecard build, so its time isn't counted twice.
 
 ## Run it
 

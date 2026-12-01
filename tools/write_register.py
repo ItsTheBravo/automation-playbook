@@ -21,8 +21,12 @@ REGISTER = [
      "Before: timed each week. After: the review time; 23 to 33 minutes of unattended machine time not counted"),
     ("Weekly scorecard app export", "Previews the weekly decks and exports them to PDF and PowerPoint in headless "
      "Chromium, with per-chunk retries, rerun-safe output and a run log", OWNER, "By hand, weekly", "Streamlit; Python; "
-     "Playwright; PowerPoint", "About 1.5 days before; about 10 minutes now, per weekly report",
-     "Stated by the owner; how it was timed is to be confirmed"),
+     "Playwright; PowerPoint", "Counted in the weekly scorecard build",
+     "Part of the weekly scorecard build; not counted again here"),
+    ("Weekly sales trend report", "Turns weekly retail sales and store exports into a filterable product trend report and "
+     "a PowerPoint deck of trend slides", OWNER, "Weekly", "Python; Streamlit; PowerPoint",
+     "About 1.5 days (11 to 12 hours) a week before; about 10 minutes now",
+     "Before: an analyst's measured end-to-end time (owner); a day is 7.5 to 8 hours"),
     ("Morning data pull and dashboard refresh", "Runs a dashboard's SQL queries each morning, lands the results on a team "
      "site, then refreshes the Power BI dataflow and models in the service", OWNER, "Scheduled: daily 07:00",
      "Python; SQL; Parquet; SharePoint; Power BI dataflow and REST API", NOT_MEASURED, ""),
@@ -73,9 +77,9 @@ ROI = [
     ("Weekly scorecard build", "Week", "About 16 hours", "About 1 minute", 959, 3, 48,
      "Before timed each week; three fully unattended weeks counted; machine time and development time not counted",
      "", "", "6 weekly cycles built by the pipeline to the end of November 2026; only the 3 fully unattended ones counted"),
-    ("Weekly scorecard app export", "Weekly report", "About 1.5 days", "About 10 minutes", "", "", "",
-     "Stated by the owner; timing method to confirm", "", "", "Minutes saved left blank until the length of a day and the "
-     "timing method are confirmed"),
+    ("Weekly sales trend report", "Weekly report", "About 1.5 days (11 to 12 hours)", "About 10 minutes", 665, "", "",
+     "Before: an analyst's measured end-to-end time (owner); 665 minutes uses a 7.5-hour day (710 with an 8-hour day)",
+     "", "", "Units to date not recorded: fill with the number of weekly reports made since it was automated"),
     ("Field-rep assistant", "Store brief", "7.2 minutes", "0.8 minutes", 6.4, "", "",
      "Timed with 5 reps; a small benchmark, not a population average", "", "None, by design", "Briefs to date left "
      "blank: fill from the weekly usage summary"),
