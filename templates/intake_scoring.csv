@@ -1,0 +1,2 @@
+Request,Requester (role),Date,Value (1-5),Effort (1-5),Risk (1-5),Priority,Decision,Reasons,Next review
+"Example (made up): weekly stock file emailed to the field team",Field sales manager,2026-12-01,2,2,2,10,Plan (Next),"About 2 hours a month by hand; existing tools; a check catches an empty file",2027-01-05
