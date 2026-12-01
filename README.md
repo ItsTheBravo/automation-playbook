@@ -7,6 +7,7 @@ register, filled in with real figures only. Everything is generic: no client, re
 
 | File | Use it to |
 |---|---|
+| [docs/how-i-run-automation.md](docs/how-i-run-automation.md) | Read how I use these templates: intake, return on investment, roadmap, enablement and mentoring, on one page |
 | [register/automation_register.csv](register/automation_register.csv) | See every automation I run: what it does, owner, trigger, systems, hours saved and the basis for that figure (19 automations, described generically) |
 | [register/roi.csv](register/roi.csv) | Return on investment with real figures only: before and after per unit, units to date, the basis; blank where nobody has measured |
 | [templates/intake_scoring.md](templates/intake_scoring.md) | Score a request on value, effort and risk, and turn the scores into Now, Next or Park |
