@@ -1,6 +1,6 @@
 # DR-002: A cloud flow, not a scheduled task on a PC, for the weekly usage summary
 
-Date: 2026-12-01        Decided by: BI lead        Status: accepted (built; not yet switched on)
+Date: 2026-12-01        Decided by: me        Status: accepted (switched on 1 Dec 2026)
 
 ## Context
 
