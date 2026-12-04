@@ -12,11 +12,11 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 REGISTER_FIELDS = ["Automation", "What it does", "Owner", "Trigger", "Systems", "Hours saved", "Basis"]
 NOT_MEASURED = "Not measured"
-OWNER = "BI lead"
+OWNER = "Me"
 REGISTER = [
     ("Weekly scorecard build", "Builds two weekly field-sales scorecard decks (84 charts) from source data, checks every "
      "distribution figure against the dashboard before publishing, and sends a build summary", f"{OWNER} (a colleague runs "
-     "it from a setup kit when the owner is away)", "Scheduled: Mondays 07:30", "Python; Power BI (DAX over REST); SQL; "
+          "it from a setup kit when I'm away)", "Scheduled: Mondays 07:30", "Python; Power BI (DAX over REST); SQL; "
      "PowerPoint; Outlook; Windows Task Scheduler", "About 16 hours a week before; about 1 minute of review now",
      "Before: timed each week. After: the review time; 23 to 33 minutes of unattended machine time not counted"),
     ("Weekly scorecard app export", "Previews the weekly decks and exports them to PDF and PowerPoint in headless "
@@ -38,8 +38,8 @@ REGISTER = [
      "phrase list changes, and keeps a results table", OWNER, "Every weekly build and every change", "Python; pytest",
      "Not applicable (a quality check)", ""),
     ("Weekly assistant usage summary", "Counts each week's users, briefs, questions, failures and model cost (always "
-     "zero: no model is called) for both assistants, aggregates only", OWNER, "Scheduled: Mondays 07:00 (built, not yet "
-     "switched on)", "Power Automate; SharePoint lists; Teams", NOT_MEASURED, ""),
+     "zero: no model is called) for both assistants, aggregates only", OWNER,      "Scheduled: Mondays 07:00 (switched on "
+          "1 Dec 2026)", "Power Automate; SharePoint lists; Teams", NOT_MEASURED, ""),
     ("KPI hub", "Scores two countries' KPIs from one schema and checks the outputs against the source before publishing",
      OWNER, "Monthly", "Python; Power BI; GitHub Actions", "About 20 hours a month of manual scoring replaced; the time it "
      "takes now is not recorded", "Stated by the owner"),

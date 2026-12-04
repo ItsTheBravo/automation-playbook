@@ -1,7 +1,8 @@
 # How I run automation
 
-I lead BI and automation in the data team of a field-sales agency that serves FMCG clients: a team of three, alongside a
-Data & Insights Lead, reporting to the Retail Director. The examples come from four builds: weekly client scorecards made
+I'm a Retail Insights & Data Analyst in the data team of a field-sales agency that serves FMCG clients, reporting to the
+Retail Director. I build and run the team's automation and coach three colleagues day to day, alongside a Data &
+Insights Lead. The examples come from four builds: weekly client scorecards made
 by a pipeline, a weekly sales trend report, a KPI hub, and a field-rep assistant built for 21 reps across two client
 teams. Every figure is measured or on record; anything unmeasured is marked.
 
@@ -44,8 +45,8 @@ scoring).
 [Now, Next, Later and Retired](../templates/roadmap.md), each item scored at intake and given a measure of success.
 
 - **Now:** move the scorecard build's last office-network step, a database pull from a PC, to the cloud (done when the
-  Monday build needs no PC); a weekly usage summary for the assistant as a cloud flow (built and tested, waiting to be
-  switched on).
+  Monday build needs no PC);   a weekly usage summary for the assistant as a cloud flow (switched on 1 Dec 2026; its first four Monday runs are
+    checked by hand against the Python report).
 - **Next:** row-level security, so a rep's own-store access is enforced rather than a default view (scope to agree); a
   faster answer engine with no spreadsheet in the answer path (built; live once it passes its self-test).
 - **Parked:** offers in the store priorities, until the offers sheet has an owner and a format; hosted voice services,
@@ -72,12 +73,12 @@ covers GDPR and the EU AI Act.
 - A setup kit lets another PC run the Monday scorecard build. My November leave was its first real test: one data feed
   still ran under a colleague's account and failed, so one week's decks were made by hand and the next went out two
   days late. The feed now reads team sites only.
-- Three short explainer films, plus demos and walkthroughs for managers and account teams, including a live demo of the
-  voice proof of concept to management.
+- Three short explainer films, plus demos for managers and account teams on calls and in person, including a live demo
+  of the voice proof of concept to management.
 
 ## Mentoring
 
-- I manage my three direct reports' day-to-day work, pair with them 1:1 on BI and automation workflows, and sign off
-  their QA.
+- I coach three colleagues and coordinate their day-to-day BI and automation work (they don't report to me): I pair
+  with them 1:1 on workflows and sign off their QA.
 - The Data & Insights Lead runs and checks the Monday build when I'm away, and was second tester on the second team's
   assistant.

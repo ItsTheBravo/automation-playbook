@@ -1,6 +1,6 @@
 # DR-001: Deterministic answers, not a language model, for the field-rep assistant
 
-Date: 2026-10-21        Decided by: BI lead        Status: accepted
+Date: 2026-10-21        Decided by: me        Status: accepted
 
 ## Context
 
