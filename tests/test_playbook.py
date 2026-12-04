@@ -1,5 +1,7 @@
 """The playbook's filled register and ROI sheet hold only figures with a stated basis, and the workbook builds."""
 import csv
+import datetime as dt
+import re
 import sys
 from pathlib import Path
 
@@ -8,6 +10,7 @@ import pytest
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "tools"))
 
+import build_attendance  # noqa: E402
 import build_workbook  # noqa: E402
 import write_register  # noqa: E402
 
@@ -58,3 +61,32 @@ def test_the_workbook_builds_in_the_house_style(tmp_path):
     assert (header.fill.fgColor.rgb[-6:], header.font.color.rgb[-6:], header.font.name) == ("2B2A28", "FAF7F2", "Aptos")
     assert book["Register"]["A3"].border.bottom.color.rgb[-6:] == "B5532A"
     assert str(book["Intake scoring"]["G4"].value).startswith("=IF(COUNT(")
+
+
+def test_the_attendance_sheet_builds_in_the_house_style(tmp_path):
+    openpyxl = pytest.importorskip("openpyxl")
+    ws = openpyxl.load_workbook(build_attendance.build(tmp_path / "a.xlsx", date=dt.date(2027, 1, 14)))["Attendance"]
+    header = ws.cell(build_attendance.HEADER, 1)
+    assert (header.fill.fgColor.rgb[-6:], header.font.color.rgb[-6:], header.font.name) == ("2B2A28", "FAF7F2", "Aptos")
+    assert header.border.bottom.color.rgb[-6:] == "B5532A"
+    first, last = build_attendance.HEADER + 1, build_attendance.HEADER + build_attendance.PLACES
+    assert ws.cell(last + 1, 3).value == f'=COUNTIF(C{first}:C{last},"Yes")'
+    assert {str(v.sqref) for v in ws.data_validations.dataValidation} == {f"C{first}:C{last}", f"D{first}:D{last}"}
+    assert ws.freeze_panes == f"B{first}"
+
+
+def test_the_quarterly_slide_takes_its_figures_from_the_register(tmp_path):
+    pptx = pytest.importorskip("pptx")
+    import quarterly_summary
+
+    figures = quarterly_summary.figures()
+    register = rows(ROOT / "register" / "automation_register.csv")
+    assert figures["automations"] == len(register)
+    deck = pptx.Presentation(quarterly_summary.build(tmp_path / "q.pptx", "Q4 2026", dt.date(2026, 12, 4)))
+    assert len(deck.slides) == 1
+    words = " ".join(shape.text_frame.text for shape in deck.slides[0].shapes if shape.has_text_frame)
+    assert f"{figures['hours']:,.0f} hours" in words and "Q4 2026 to 4 Dec 2026" in words
+    register_text = " ".join(" ".join(row.values()) for row in register)
+    for name, what, _ in quarterly_summary.MEASURED[:3]:      # the fourth is the evaluation's score, not a register figure
+        for number in re.findall(r"\d+(?:\.\d+)?", what):
+            assert number in register_text, (name, number)
