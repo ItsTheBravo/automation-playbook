@@ -34,24 +34,23 @@ register, filled in with real figures only. Everything is generic: no client, re
 
 ## What the register shows today
 
-20 automations. Four have figures on record:
+20 automations. Three have figures on record:
 
 | Automation | Figure | Basis |
 |---|---|---|
 | Weekly scorecard build | About 16 hours a week by hand; about 1 minute of review now. About 48 hours saved over the first 3 fully unattended weeks | Before: timed each week; machine time and build time not counted |
 | Weekly sales trend report | About 1.5 days (11 to 12 hours) a week before; about 10 minutes now. About 288 hours saved over 26 weekly reports (1 Jun to 23 Nov 2026) | Before: an analyst's measured end-to-end time, as stated by the owner; one report every week since 1 Jun 2026 (owner) |
-| Field-rep assistant | 7.2 minutes per store brief before; 0.8 minutes now | Timed with 5 reps (a small benchmark) |
 | KPI hub | About 20 hours a month of manual scoring before; about 5 minutes of hands-on time a month now | Both stated by the owner (the time now on 7 Dec 2026); not timed |
 
-Of the other 16, 14 say "Not measured", one is a quality check (the evaluation set), and one, the scorecard app's
+Of the other 17, 15 say "Not measured", one is a quality check (the evaluation set), and one, the scorecard app's
 export, is part of the scorecard build, so its time isn't counted twice.
 
 ## The quarter on one slide
 
-![The quarter on one slide: 20 automations on the register, 336 hours saved to date and 91 of 100 assistant answers right, with measured results, risks and next steps](docs/img/quarterly-summary.png)
+![The quarter on one slide: 20 automations on the register, 336 hours saved to date and 91 of 100 assistant answers right, with measured results and next steps](docs/img/quarterly-summary.png)
 
-*What it shows: the slide `tools/quarterly_summary.py` builds from the register and ROI sheet, as of 4 Dec 2026. Every
-figure on it names its basis.*
+*What it shows: the slide `tools/quarterly_summary.py` builds from the register and ROI sheet, as of 7 Dec 2026. Every
+figure on it names its basis. Risks are internal: `--risks <file>` adds them for a run that stays in-house.*
 
 ## How to run it
 

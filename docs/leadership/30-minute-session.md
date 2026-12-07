@@ -19,7 +19,7 @@ For the data team, account managers and field managers. Internal only: the live 
 
 | Minutes | Part | What happens |
 |---|---|---|
-| 0 to 5 | The problem | Pulling a store brief together took 7.2 minutes by hand, and 0.8 minutes with the assistant (timed with 5 reps). Reps act on these figures in the shop, so one wrong figure ends trust in the tool |
+| 0 to 5 | The problem | Before a visit, a rep looks up the store's gaps, last visit and KPIs by hand. Reps act on these figures in the shop, so one wrong figure ends trust in the tool |
 | 5 to 15 | Live demo | Ask for a store brief, then a follow-up about the open store, then log an outcome. Show what happens with an unclear store name (the "which store did you mean?" list) and with a question it doesn't know (the fixed "not understood" reply) |
 | 15 to 23 | How it stays right | A weekly build writes every reply in advance and must match the scorecard before it publishes. The evaluation: 91 of 100 real inputs right, the 9 misses, and why each failed safe ([write-up](../writeups/evaluating-a-field-rep-assistant.md)) |
 | 23 to 28 | Questions | Note any phrasing it should learn: a reviewed addition to the phrase list is how it improves |
