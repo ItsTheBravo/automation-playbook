@@ -87,6 +87,20 @@ def test_the_quarterly_slide_takes_its_figures_from_the_register(tmp_path):
     words = " ".join(shape.text_frame.text for shape in deck.slides[0].shapes if shape.has_text_frame)
     assert f"{figures['hours']:,.0f} hours" in words and "Q4 2026 to 4 Dec 2026" in words
     register_text = " ".join(" ".join(row.values()) for row in register)
-    for name, what, _ in quarterly_summary.MEASURED[:3]:      # the fourth is the evaluation's score, not a register figure
+    for name, what, basis in quarterly_summary.MEASURED:
+        if basis.startswith("evaluation set"):      # the evaluation's score, not a register figure
+            continue
         for number in re.findall(r"\d+(?:\.\d+)?", what):
             assert number in register_text, (name, number)
+
+
+def test_the_quarterly_slide_lists_risks_only_when_given(tmp_path):
+    pptx = pytest.importorskip("pptx")
+    import quarterly_summary
+
+    def words(risks=None):
+        deck = pptx.Presentation(quarterly_summary.build(tmp_path / "q.pptx", "Q4 2026", dt.date(2026, 12, 4), risks))
+        return " ".join(shape.text_frame.text for shape in deck.slides[0].shapes if shape.has_text_frame)
+
+    assert "Risks" not in words()
+    assert "Risks" in words(["A feed has no owner"]) and "A feed has no owner" in words(["A feed has no owner"])

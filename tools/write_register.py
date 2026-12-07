@@ -32,8 +32,7 @@ REGISTER = [
      "Python; SQL; Parquet; SharePoint; Power BI dataflow and REST API", NOT_MEASURED, ""),
     ("Field-rep assistant (two client teams)", "A weekly build of every store's brief, answered by a deterministic lookup "
      "in a Teams agent, a phone app and a 07:00 morning card; no AI-written answers", OWNER, "Weekly build; questions on "
-     "demand", "Python; Copilot Studio; Power Apps; Power Automate; Office Scripts; SharePoint lists",
-     "7.2 minutes before, 0.8 minutes now, per store brief", "Timed with 5 reps"),
+     "demand", "Python; Copilot Studio; Power Apps; Power Automate; Office Scripts; SharePoint lists", NOT_MEASURED, ""),
     ("Assistant evaluation set", "Scores the assistant on 100 real inputs with labelled answers whenever its code or "
      "phrase list changes, and keeps a results table", OWNER, "Every weekly build and every change", "Python; pytest",
      "Not applicable (a quality check)", ""),
@@ -81,9 +80,6 @@ ROI = [
      "Before: an analyst's measured end-to-end time (owner); 665 minutes uses a 7.5-hour day (710 with an 8-hour day)",
      "", "", "26 weekly reports, weeks of 1 Jun to 23 Nov 2026: one every week since the first on 1 Jun (owner, 4 Dec "
      "2026). The period reports every 4 weeks aren't counted: nobody has timed one"),
-    ("Field-rep assistant", "Store brief", "7.2 minutes", "0.8 minutes", 6.4, "", "",
-     "Timed with 5 reps; a small benchmark, not a population average", "", "None, by design", "Briefs to date left "
-     "blank: fill from the weekly usage summary"),
     ("KPI hub", "Month", "About 20 hours", "About 5 minutes", 1195, "", "",
      "Both stated by the owner (the time now on 7 Dec 2026); not timed", "", "",
      "Months run to date not recorded, so no hours saved to date"),

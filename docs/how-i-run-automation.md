@@ -26,7 +26,6 @@ Net, not gross: the review time that remains counts; unattended machine time and
 |---|---|---|---|
 | Weekly scorecards (two decks, 84 charts) | About 16 hours a week | About 1 minute of review | Timed. About 48 hours saved over the first three fully unattended weeks |
 | Weekly sales trend report | About 1.5 days a week (11 to 12 hours) | About 10 minutes | Measured: an analyst's end-to-end time before it was automated. About 288 hours saved over 26 weekly reports (1 Jun to 23 Nov 2026) |
-| A field rep's store brief | 7.2 minutes a store | 0.8 minutes | Timed with 5 reps |
 | KPI hub (two countries' monthly KPI scoring) | About 20 hours a month | About 5 minutes of hands-on time | Both my own figures; not timed |
 | Assistant accuracy | | 91 of 100 real questions right | Evaluation set, rerun on every change. Misses: 3 typed follow-ups not understood, 6 scraps of chatter answered instead of ignored. None opened another rep's store |
 | Added licence cost | | None | Below |
@@ -47,8 +46,7 @@ Not counted: the KPI hub's hours saved to date, because the months it has run ar
 - **Now:** move the scorecard build's last office-network step, a database pull from a PC, to the cloud (done when the
   Monday build needs no PC);   a weekly usage summary for the assistant as a cloud flow (switched on 1 Dec 2026; its first four Monday runs are
     checked by hand against the Python report).
-- **Next:** row-level security, so a rep's own-store access is enforced rather than a default view (scope to agree); a
-  faster answer engine with no spreadsheet in the answer path (built; live once it passes its self-test).
+- **Next:** a faster answer engine with no spreadsheet in the answer path (built; live once it passes its self-test).
 - **Parked:** offers in the store priorities, until the offers sheet has an owner and a format; hosted voice services,
   until there is a data-protection decision on sending reply text to a third party.
 

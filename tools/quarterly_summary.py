@@ -1,11 +1,13 @@
-"""The quarter on one slide: the register, hours saved to date, measured results, risks and what's next.
+"""The quarter on one slide: the register, hours saved to date, measured results and what's next.
 
     python tools/quarterly_summary.py                                     # quarterly_summary.pptx, as of today
     python tools/quarterly_summary.py --quarter "Q4 2026" --as-of 2026-12-04
+    python tools/quarterly_summary.py --risks risks.txt                   # adds a Risks column, one risk a line
 
-The counts and hours come from register/ (the CSVs write_register.py keeps). The measured results, risks and next steps
-are listed below, each from a record: the register, the evaluation and the roadmap in docs/how-i-run-automation.md. The
-deck is generated, not kept in the repository; docs/img/quarterly-summary.png is a picture of it.
+The counts and hours come from register/ (the CSVs write_register.py keeps). The measured results and next steps are
+listed below, each from a record: the register, the evaluation and the roadmap in docs/how-i-run-automation.md. Risks
+are internal, so they come only from a file you pass and are never kept here. The deck is generated, not kept in the
+repository; docs/img/quarterly-summary.png is a picture of it.
 """
 from __future__ import annotations
 
@@ -30,17 +32,10 @@ NO_FIGURE = {write_register.NOT_MEASURED, "Not applicable (a quality check)", "C
 MEASURED = [   # short forms of the register's figures; a test checks each number is in the register or the evaluation
     ("Weekly scorecards", "about 16 hours a week by hand, now about 1 minute of review", "timed"),
     ("Weekly sales trend report", "about 1.5 days a week, now about 10 minutes", "measured by the analyst"),
-    ("Store brief", "7.2 minutes, now 0.8 minutes", "timed with 5 reps"),
     ("Assistant accuracy", "91 of 100 real inputs right", "evaluation set, 1 Dec 2026"),
-]
-RISKS = [      # from the assistant's recorded status and the roadmap
-    "The field-rep assistant is built and in testing; it isn't shared with the 21 reps yet",
-    "Reps see their own stores through a default view, not enforced security",
-    "One step of the scorecard build still runs from a PC on the office network",
 ]
 NEXT = [       # the roadmap's Now and Next, and DR-002's review
     "Move the scorecard build's last PC step to the cloud",
-    "Row-level security for the assistant (scope to agree)",
     "A faster answer engine with no spreadsheet in the answer path",
     "Check the usage summary's first four Monday runs against the Python report",
 ]
@@ -84,7 +79,7 @@ def text(slide, box: tuple[float, float, float, float], lines: list[tuple[str, i
         run.font.color.rgb = RGBColor.from_string(colour)
 
 
-def build(out: Path, quarter: str, as_of: dt.date) -> Path:
+def build(out: Path, quarter: str, as_of: dt.date, risks: list[str] | None = None) -> Path:
     f = figures()
     deck = Presentation()
     deck.slide_width, deck.slide_height = Inches(13.333), Inches(7.5)
@@ -110,10 +105,12 @@ def build(out: Path, quarter: str, as_of: dt.date) -> Path:
         text(slide, (0.5 + i * 4.15, 1.75, 3.95, 1.55),
              [(big, 30, TERRACOTTA, True), (caption, 14, CHARCOAL, True), (basis, 10, GREY, False)], fill=BEIGE)
 
-    columns = [("Measured results", [f"{name}: {what} ({basis})" for name, what, basis in MEASURED]),
-               ("Risks", RISKS), ("Next", NEXT)]
+    columns = [("Measured results", [f"{name}: {what} ({basis})" for name, what, basis in MEASURED])]
+    columns += [("Risks", risks)] if risks else []
+    columns += [("Next", NEXT)]
+    width = (12.25 - 0.2 * (len(columns) - 1)) / len(columns)
     for i, (heading, items) in enumerate(columns):
-        text(slide, (0.5 + i * 4.15, 3.55, 3.95, 3.3),
+        text(slide, (0.5 + i * (width + 0.2), 3.55, width, 3.3),
              [(heading, 16, TERRACOTTA, True)] + [(f"•  {item}", 12, CHARCOAL, False) for item in items])
 
     text(slide, (0.5, 6.95, 12.3, 0.35), [("Sources: register/automation_register.csv, register/roi.csv, the evaluation "
@@ -127,9 +124,12 @@ def main() -> int:
     parser.add_argument("--quarter", help='e.g. "Q4 2026" (default: the quarter of --as-of)')
     parser.add_argument("--as-of", type=dt.date.fromisoformat, default=dt.date.today(), help="yyyy-mm-dd")
     parser.add_argument("--out", type=Path, default=ROOT / "quarterly_summary.pptx")
+    parser.add_argument("--risks", type=Path, help="a text file, one risk a line: adds a Risks column")
     args = parser.parse_args()
     quarter = args.quarter or f"Q{(args.as_of.month - 1) // 3 + 1} {args.as_of.year}"
-    print(f"wrote {build(args.out, quarter, args.as_of)}")
+    risks = [line.strip() for line in args.risks.read_text(encoding="utf-8-sig").splitlines()
+             if line.strip()] if args.risks else None
+    print(f"wrote {build(args.out, quarter, args.as_of, risks)}")
     return 0
 
 
