@@ -34,14 +34,15 @@ register, filled in with real figures only. Everything is generic: no client, re
 
 ## What the register shows today
 
-19 automations. Two have figures on record:
+19 automations. Three have figures on record:
 
 | Automation | Figure | Basis |
 |---|---|---|
 | Weekly scorecard build | About 16 hours a week by hand; about 10 minutes with the app from June 2026, and about 1 minute of review with the pipeline from October. About 396 hours saved over 25 weekly cycles (1 Jun to 23 Nov 2026) | Before: timed each week; every week counted at the app's 10 minutes; machine time and build time not counted |
+| Field-rep assistant | 7.2 minutes per store brief before; 0.8 minutes now. About 58 minutes a rep a day across 9 planned calls a day | Stopwatch with 5 reps at the 18 Nov 2026 onboarding session (a small benchmark); calls per day from the journey plan (median) |
 | KPI hub | About 20 hours a month of manual scoring before; about 5 minutes of hands-on time a month now | Both stated by the owner (the time now on 7 Dec 2026); not timed |
 
-Of the other 17, 15 say "Not measured", one is a quality check (the evaluation set), and one, the scorecard app's
+Of the other 16, 14 say "Not measured", one is a quality check (the evaluation set), and one, the scorecard app's
 export, is part of the scorecard build, so its time isn't counted twice.
 
 ## The quarter on one slide

@@ -30,7 +30,9 @@ REGISTER = [
      "Python; SQL; Parquet; SharePoint; Power BI dataflow and REST API", NOT_MEASURED, ""),
     ("Field-rep assistant (two client teams)", "A weekly build of every store's brief, answered by a deterministic lookup "
      "in a Teams agent, a phone app and a 07:00 morning card; no AI-written answers", OWNER, "Weekly build; questions on "
-     "demand", "Python; Copilot Studio; Power Apps; Power Automate; Office Scripts; SharePoint lists", NOT_MEASURED, ""),
+     "demand", "Python; Copilot Studio; Power Apps; Power Automate; Office Scripts; SharePoint lists",
+     "7.2 minutes before, 0.8 minutes now, per store brief",
+     "Stopwatch with 5 reps at the 18 Nov 2026 onboarding session; about 58 minutes a rep a day across 9 planned calls"),
     ("Assistant evaluation set", "Scores the assistant on 100 real inputs with labelled answers whenever its code or "
      "phrase list changes, and keeps a results table", OWNER, "Every weekly build and every change", "Python; pytest",
      "Not applicable (a quality check)", ""),
@@ -71,6 +73,10 @@ REGISTER = [
 ROI_FIELDS = ["Automation", "Unit", "Before (hands-on)", "After (hands-on)", "Saved per unit (minutes)",
               "Units to date", "Hours saved to date", "Basis", "Build hours", "Added licence cost", "Notes"]
 ROI = [
+    ("Field-rep assistant", "Store brief", "7.2 minutes", "0.8 minutes", 6.4, "", "",
+     "Stopwatch with 5 reps at the 18 Nov 2026 onboarding session; a small benchmark, not a population average", "",
+     "None, by design", "About 58 minutes a rep a day across 9 planned calls a day (journey-plan median); briefs to date "
+     "left blank here: see the production telemetry in the assistant's repository"),
     ("Weekly scorecard build", "Week", "About 16 hours",
      "About 10 minutes (app, from June 2026); about 1 minute (pipeline, from October 2026)", 950, 25, 396,
      "Before: timed each week (owner, confirmed 15 Dec 2026). Every week counted at the app's 10 minutes, so the pipeline "
