@@ -43,9 +43,8 @@ Not counted: the KPI hub's hours saved to date, because the months it has run ar
 
 [Now, Next, Later and Retired](../templates/roadmap.md), each item scored at intake and given a measure of success.
 
-- **Now:** move the scorecard build's last office-network step, a database pull from a PC, to the cloud (done when the
-  Monday build needs no PC);   a weekly usage summary for the assistant as a cloud flow (switched on 1 Dec 2026; its first four Monday runs are
-    checked by hand against the Python report).
+- **Now:** a weekly usage summary for the assistant as a cloud flow (switched on 1 Dec 2026; its first four Monday runs
+  are checked by hand against the Python report).
 - **Next:** a faster answer engine with no spreadsheet in the answer path (built; live once it passes its self-test).
 - **Parked:** offers in the store priorities, until the offers sheet has an owner and a format; hosted voice services,
   until there is a data-protection decision on sending reply text to a third party.
@@ -68,9 +67,8 @@ covers GDPR and the EU AI Act.
 
 - Every build has an SOP in a shared library, so anyone can answer "how does this work, and why?" without me, with a
   Word copy for colleagues who don't read Markdown.
-- A setup kit lets another PC run the Monday scorecard build. My November leave was its first real test: one data feed
-  still ran under a colleague's account and failed, so one week's decks were made by hand and the next went out two
-  days late. The feed now reads team sites only.
+- A setup kit lets another PC run the Monday scorecard build. Every source it reads comes from a shared team site or the
+  Power BI service, not from files on one person's PC.
 - Three short explainer films, plus demos for managers and account teams on calls and in person, including a live demo
   of the voice proof of concept to management.
 

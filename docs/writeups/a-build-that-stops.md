@@ -1,8 +1,8 @@
 # A build that stops instead of publishing a wrong number
 
 Every Monday a client gets two scorecard decks: 84 charts on store coverage, distribution and space for a field team.
-Built by hand, they took about 16 hours a week (timed). Since October 2026 a scheduled build has made them, and review
-takes about a minute.
+Built by hand, they took about 16 hours a week (timed). Since October 2026 a build pipeline has made most weeks' decks,
+and review takes about a minute.
 
 The time saved isn't the interesting part. What made it safe to automate is one rule: **when the build can't show that a
 figure is right, it stops.**
@@ -20,12 +20,10 @@ Before a deck can be published, the build checks it three ways:
 
 Each Monday a summary goes to me and a colleague: what was built, what was checked, and anything that stopped it.
 
-## When it stopped for real
+## Sources live where anyone can run them
 
-In November, while I was on leave, one data feed still ran under a colleague's account, and it failed. The build didn't
-publish. That week's decks were made by hand, and the next week's went out two days late. It cost a hand-built week and a
-late one, but the build never published a figure it couldn't check. The feed now reads only from team sites, so it no
-longer depends on one person's account.
+Every source the build reads comes from a shared team site or the Power BI service, not from files on one person's PC.
+A source that can't be read stops the build; nothing fills the gap with a guess or last week's figure.
 
 ## Why the checks can be trusted
 
