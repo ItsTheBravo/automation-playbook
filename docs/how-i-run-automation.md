@@ -2,8 +2,8 @@
 
 I'm a Retail Insights & Data Analyst in the data team of a field-sales agency that serves FMCG clients, reporting to the
 Retail Director. I build and run the team's automation and coach three colleagues day to day, alongside a Data &
-Insights Lead. The examples come from four builds: weekly client scorecards made
-by a pipeline, a weekly sales trend report, a KPI hub, and a field-rep assistant built for 21 reps across two client
+Insights Lead. The examples come from three builds: weekly client scorecards, made with an app from June 2026 and by a
+pipeline from October, a KPI hub, and a field-rep assistant built for 21 reps across two client
 teams. Every figure is measured or on record; anything unmeasured is marked.
 
 ## Intake
@@ -24,8 +24,7 @@ Net, not gross: the review time that remains counts; unattended machine time and
 
 | Automation | Before | After | Basis |
 |---|---|---|---|
-| Weekly scorecards (two decks, 84 charts) | About 16 hours a week | About 1 minute of review | Timed. About 48 hours saved over the first three fully unattended weeks |
-| Weekly sales trend report | About 1.5 days a week (11 to 12 hours) | About 10 minutes | Measured: an analyst's end-to-end time before it was automated. About 288 hours saved over 26 weekly reports (1 Jun to 23 Nov 2026) |
+| Weekly scorecards (two decks, 84 charts) | About 16 hours a week | About 10 minutes with the app from June 2026; about 1 minute of review with the pipeline from October | Timed. About 396 hours saved over 25 weekly cycles (1 Jun to 23 Nov 2026), every week counted at the app's 10 minutes |
 | KPI hub (two countries' monthly KPI scoring) | About 20 hours a month | About 5 minutes of hands-on time | Both my own figures; not timed |
 | Assistant accuracy | | 91 of 100 real questions right | Evaluation set, rerun on every change. Misses: 3 typed follow-ups not understood, 6 scraps of chatter answered instead of ignored. None opened another rep's store |
 | Added licence cost | | None | Below |

@@ -16,17 +16,15 @@ OWNER = "Me"
 REGISTER = [
     ("Weekly scorecard build", "Builds two weekly field-sales scorecard decks (84 charts) from source data, checks every "
      "distribution figure against the dashboard before publishing, and sends a build summary", f"{OWNER} (a colleague runs "
-          "it from a setup kit when I'm away)", "Scheduled: Mondays 07:30", "Python; Power BI (DAX over REST); SQL; "
-     "PowerPoint; Outlook; Windows Task Scheduler", "About 16 hours a week before; about 1 minute of review now",
-     "Before: timed each week. After: the review time; 23 to 33 minutes of unattended machine time not counted"),
+          "it from a setup kit when I'm away)", "Weekly, Mondays", "Python; Power BI (DAX over REST); SQL; "
+     "PowerPoint; Outlook; Windows Task Scheduler", "About 16 hours a week by hand; about 10 minutes with the app from "
+     "June 2026; about 1 minute of review with the pipeline from October 2026",
+     "Before: timed each week. After: the app's hands-on time (owner), then the review time; 23 to 33 minutes of "
+     "unattended machine time not counted"),
     ("Weekly scorecard app export", "Previews the weekly decks and exports them to PDF and PowerPoint in headless "
      "Chromium, with per-chunk retries, rerun-safe output and a run log", OWNER, "By hand, weekly", "Streamlit; Python; "
      "Playwright; PowerPoint", "Counted in the weekly scorecard build",
      "Part of the weekly scorecard build; not counted again here"),
-    ("Weekly sales trend report", "Turns weekly retail sales and store exports into a filterable product trend report and "
-     "a PowerPoint deck of trend slides", OWNER, "Weekly", "Python; Streamlit; PowerPoint",
-     "About 1.5 days (11 to 12 hours) a week before; about 10 minutes now",
-     "Before: an analyst's measured end-to-end time (owner); a day is 7.5 to 8 hours"),
     ("Morning data pull and dashboard refresh", "Runs a dashboard's SQL queries each morning, lands the results on a team "
      "site, then refreshes the Power BI dataflow and models in the service", OWNER, "Scheduled: daily 07:00",
      "Python; SQL; Parquet; SharePoint; Power BI dataflow and REST API", NOT_MEASURED, ""),
@@ -73,13 +71,12 @@ REGISTER = [
 ROI_FIELDS = ["Automation", "Unit", "Before (hands-on)", "After (hands-on)", "Saved per unit (minutes)",
               "Units to date", "Hours saved to date", "Basis", "Build hours", "Added licence cost", "Notes"]
 ROI = [
-    ("Weekly scorecard build", "Week", "About 16 hours", "About 1 minute", 959, 3, 48,
-     "Before timed each week; three fully unattended weeks counted; machine time and development time not counted",
-     "", "", "6 weekly cycles built by the pipeline to the end of November 2026; only the 3 fully unattended ones counted"),
-    ("Weekly sales trend report", "Weekly report", "About 1.5 days (11 to 12 hours)", "About 10 minutes", 665, 26, 288,
-     "Before: an analyst's measured end-to-end time (owner); 665 minutes uses a 7.5-hour day (710 with an 8-hour day)",
-     "", "", "26 weekly reports, weeks of 1 Jun to 23 Nov 2026: one every week since the first on 1 Jun (owner, 4 Dec "
-     "2026). The period reports every 4 weeks aren't counted: nobody has timed one"),
+    ("Weekly scorecard build", "Week", "About 16 hours",
+     "About 10 minutes (app, from June 2026); about 1 minute (pipeline, from October 2026)", 950, 25, 396,
+     "Before: timed each week (owner, confirmed 15 Dec 2026). Every week counted at the app's 10 minutes, so the pipeline "
+     "weeks' extra 9 minutes aren't counted; machine time and development time not counted", "", "",
+     "25 weekly cycles, weeks of 1 Jun to 23 Nov 2026: one every week since 1 Jun (owner), less one week made by hand. "
+     "Replaces two rows that counted these weeks twice (15 Dec 2026). The period decks every 4 weeks aren't counted"),
     ("KPI hub", "Month", "About 20 hours", "About 5 minutes", 1195, "", "",
      "Both stated by the owner (the time now on 7 Dec 2026); not timed", "", "",
      "Months run to date not recorded, so no hours saved to date"),

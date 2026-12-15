@@ -31,11 +31,9 @@ NO_FIGURE = {write_register.NOT_MEASURED, "Not applicable (a quality check)", "C
 
 MEASURED = [   # short forms of the register's figures; a test checks each number is in the register or the evaluation
     ("Weekly scorecards", "about 16 hours a week by hand, now about 1 minute of review", "timed"),
-    ("Weekly sales trend report", "about 1.5 days a week, now about 10 minutes", "measured by the analyst"),
     ("Assistant accuracy", "91 of 100 real inputs right", "evaluation set, 1 Dec 2026"),
 ]
 NEXT = [       # the roadmap's Now and Next, and DR-002's review
-    "Move the scorecard build's last PC step to the cloud",
     "A faster answer engine with no spreadsheet in the answer path",
     "Check the usage summary's first four Monday runs against the Python report",
 ]
